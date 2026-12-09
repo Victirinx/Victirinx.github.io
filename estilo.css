@@ -40,3 +40,13 @@ a { color: var(--enlace); text-underline-offset: 2px; overflow-wrap: anywhere; }
 .apps .que { color: var(--suave); }
 hr { border: 0; border-top: 3px double var(--linea); margin: 3rem 0 1rem; }
 footer { color: var(--suave); font-size: 14px; padding-top: 24px; padding-bottom: 32px; }
+/* 1.2: la lista de deseos por enlace de Detalo (detalo/lista.html). Su CSP no deja estilos en línea: el color va aquí. */
+.lista { --app: #A11D33; }
+.deseos { list-style: none; padding: 0; }
+.deseos li { border-left: 4px solid var(--app); padding: 8px 12px; margin: 12px 0; background: var(--caja); border-radius: 6px; }
+.deseos p { margin: 0; overflow-wrap: anywhere; }
+.deseo-titulo { font-weight: 700; }
+.deseo-dato { color: var(--suave); }
+.deseo-nota { white-space: pre-line; }
+.deseos .deseo-enlace { margin-top: .25rem; }
+.aviso-lista { font-size: 15px; }
