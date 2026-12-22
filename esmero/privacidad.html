@@ -20,7 +20,7 @@
         <ul>
           <li>No necesitas cuenta. Lo que anotas se guarda en tu teléfono.</li>
           <li>No vendemos tus datos.</li>
-          <li>Algo sale de tu teléfono solo en estos casos: la compra de Pro (App Store o Google Play, con RevenueCat); “Textos para publicar”, “Reporte de entrega” y “Lista de tomas”, si las usas (nuestro servidor y Claude, la IA de Anthropic); la búsqueda de arreglos de la app (Expo); los comentarios que nos mandas desde la app (nuestro servidor); la copia de tus datos a tu iCloud, si la enciendes (solo iPhone y con Pro); y cuando tú compartes algo.</li>
+          <li>Algo sale de tu teléfono en estos casos: la compra de Pro (App Store o Google Play, con RevenueCat); cuántas veces ves la pantalla de Pro y, en iPhone, si llegaste por un anuncio de la App Store (RevenueCat; abajo dice en qué países no); “Textos para publicar”, “Reporte de entrega”, “Lista de tomas” y “Mensaje para tu cliente”, si las usas (nuestro servidor y Claude, la IA de Anthropic); la consulta de versión nueva (App Store o Google Play); la búsqueda de arreglos de la app (Expo); los comentarios que nos mandas desde la app (nuestro servidor); la copia diaria de tus datos a tu iCloud Drive (solo iPhone; la apagas en la pantalla de respaldos); los reportes de traducción que mandas (nuestro servidor); y cuando tú compartes algo.</li>
         </ul>
       </div>
 
@@ -30,20 +30,22 @@
       <h2>Qué se guarda en tu teléfono</h2>
       <ul>
         <li>Tus proyectos: nombre privado, texto público, tema u oficio, notas privadas, el permiso del cliente, el reporte de entrega, los textos para publicar y la lista de tomas.</li>
-        <li>Tus fotos de antes, en medio y después, con la fecha y hora de toma: se guarda una copia dentro de la app, más chica y sin la ubicación de la foto. No se guardan en tu galería.</li>
+        <li>Tus fotos de antes, en medio y después, con la fecha y hora de toma: se guarda una copia dentro de la app, más chica y sin la ubicación de la foto. No van a tu galería, a menos que enciendas “Guardar también en Fotos” (en Android, “Guardar también en la galería”).</li>
+        <li>Tus seguimientos: cada cuánto toca la siguiente foto y qué día.</li>
         <li>Tu nombre, @ o negocio y, si lo eliges, tu logo.</li>
         <li>Tu nombre o apodo y tu foto de Perfil, si los pones. La foto se copia dentro de la app; ni el nombre ni la foto van en el respaldo.</li>
       </ul>
-      <p>Todo esto se guarda dentro de la app, en tu teléfono. No tenemos una copia. Se borra si tocas “Borrar todos mis datos” (Perfil → Ajustes → Datos) o si borras la app. Si tu teléfono hace copias en iCloud o Google, esas copias pueden incluir los datos de la app; las maneja Apple o Google con tu cuenta.</p>
+      <p>Todo esto se guarda dentro de la app, en tu teléfono. No tenemos una copia. Se borra si tocas “Borrar todos mis datos” (Perfil → Ajustes → Datos) o si borras la app. Si tu teléfono hace copias en iCloud o Google, esas copias pueden incluir los datos de la app; las maneja Apple o Google con tu cuenta. En iPhone, las copias diarias de la app en iCloud se quedan aunque toques “Borrar todos mis datos” o borres la app; las borras en Archivos, iCloud Drive.</p>
       <p>El respaldo es un archivo que tú guardas o envías. Una vez fuera de la app, lo que pase con él depende de dónde lo pongas.</p>
-      <p><strong>Respaldo en iCloud (solo iPhone, con Pro y si lo enciendes):</strong> la app guarda una vez al día una copia de tus datos en tu iCloud Drive y conserva las últimas 3. Esa copia la maneja Apple con tu cuenta; nosotros no la vemos. Lo apagas en la misma pantalla de respaldos.</p>
+      <p><strong>Respaldo automático en iCloud (solo iPhone, desde la versión 1.2 gratis y encendido):</strong> la app guarda una vez al día una copia de tus datos en tu iCloud Drive y conserva las últimas 3. Si reinstalas la app, te pregunta si quieres recuperarla. Esa copia la maneja Apple con tu cuenta; nosotros no la vemos. Lo apagas en la misma pantalla de respaldos.</p>
+      <p><strong>Widgets:</strong> si pones un widget en tu pantalla de inicio o de bloqueo, la app le pasa, dentro del teléfono, lo que muestra. Quien vea tu pantalla puede verlo.</p>
 
       <h2>Permisos que puede pedir</h2>
       <p>Cada permiso se pide la primera vez que usas la función. Puedes decir que no: el resto de la app sigue funcionando. Puedes cambiarlos cuando quieras en los ajustes del teléfono.</p>
       <ul>
-        <li><strong>Cámara:</strong> cuando tomas una foto de antes o después. Las fotos se quedan en tu teléfono.</li>
+        <li><strong>Cámara:</strong> cuando tomas una foto de antes o después. Las fotos se guardan en tu teléfono.</li>
         <li><strong>Fotos:</strong> se abre el selector del teléfono para elegir fotos de antes o después, tu logo o tu foto de Perfil; la app solo recibe las que eliges.</li>
-        <li><strong>Fotos (solo agregar):</strong> para guardar en tu galería la imagen final que eliges guardar. Tus otras fotos no se ven ni cambian.</li>
+        <li><strong>Fotos (solo agregar):</strong> para guardar en tu galería la imagen final que eliges guardar y, si lo enciendes, las fotos que tomas aquí. Tus otras fotos no se ven ni cambian.</li>
         <li><strong>Notificaciones:</strong> para tus avisos. Se programan en el teléfono; no usamos notificaciones desde un servidor.</li>
         <li><strong>Face ID, huella o código del teléfono:</strong> solo si activas el bloqueo de la app. La app no ve tu huella ni tu cara; el teléfono solo le dice si pasó o no.</li>
       </ul>
@@ -51,21 +53,27 @@
       <h2>Cuándo sale algo de tu teléfono</h2>
 
       <h3>La compra de Pro</h3>
-      <p>Pagas con tu cuenta de Apple o de Google; nunca vemos tu tarjeta. Para saber si tienes Pro usamos RevenueCat, que recibe tus compras de esta app (qué compraste, cuándo y con qué oferta), un identificador anónimo que crea la app (no tu nombre ni tu correo) y datos técnicos como el sistema y la versión de la app.
+      <p>Pagas con tu cuenta de Apple o de Google; nunca vemos tu tarjeta. Para saber si tienes Pro usamos RevenueCat, que recibe tus compras de esta app (qué compraste, cuándo y con qué oferta), un identificador anónimo que crea la app (no tu nombre ni tu correo) y datos técnicos como el sistema y la versión de la app. Con ese mismo identificador se cuenta cuántas veces ves la pantalla de Pro y desde qué parte de la app llegaste, para saber qué mejorar. No lleva nada de lo que anotas.
+        En iPhone, RevenueCat le pregunta a Apple si instalaste la app desde un anuncio de la App Store (Apple Ads) y desde cuál: la campaña, el grupo y la palabra clave. Sirve para saber qué anuncios funcionan. No pide permiso de rastreo ni usa el identificador de publicidad. No lleva nada de lo que anotas. Ni el conteo de la pantalla de Pro ni esta pregunta se hacen si la región de tu teléfono es de la Unión Europea, Noruega, Islandia, Liechtenstein, el Reino Unido o Suiza, o si no se puede leer.
         <a href="https://www.revenuecat.com/privacy/">Privacidad de RevenueCat</a>.</p>
 
-      <h3>“Textos para publicar”, “Reporte de entrega” y “Lista de tomas”: inteligencia artificial de un tercero (solo con Pro y solo si las usas)</h3>
+      <h3>“Textos para publicar”, “Reporte de entrega”, “Lista de tomas” y “Mensaje para tu cliente”: inteligencia artificial de un tercero (solo con Pro y solo si las usas)</h3>
       <p>Estas funciones preparan una propuesta con inteligencia artificial de otra empresa: <strong>Claude, de Anthropic</strong>. Antes del primer uso te pedimos permiso. Cuando tocas el botón, la app envía, cifrado, solo lo que pide esa función:</p>
       <ul>
         <li><strong>Textos para publicar:</strong> el tema, “Qué hiciste” (viene de la nota pública del par o del texto público del proyecto, y lo puedes cambiar), el tono, cuántas fotos hay, el tiempo entre ellas y, si es parte de un reto, su número. Nunca tus fotos, tus notas privadas ni el nombre del proyecto.</li>
         <li><strong>Reporte de entrega:</strong> el oficio y las notas que ves en “Lo que se envía”. Nunca tus fotos, el nombre del proyecto ni tus notas privadas.</li>
         <li><strong>Lista de tomas:</strong> el tema y lo que escribes en “Qué vas a hacer”. Nunca tus fotos, el nombre del proyecto ni tus notas privadas.</li>
+        <li><strong>Mensaje para tu cliente:</strong> el nombre público del proyecto, tus notas para el cliente, las fechas de tus fotos y el día de tu siguiente seguimiento. Nunca tus fotos ni tus notas privadas.</li>
       </ul>
       <p>Va a nuestro servidor (en Cloudflare) y de ahí a la API de Claude, de Anthropic, que prepara la propuesta. Tú revisas todo antes de guardarlo. Nuestro servidor no guarda tu texto ni tus fotos. Para verificar tu Pro manda a RevenueCat el identificador anónimo de la app. Para respetar el tope de usos guarda, por mes, cuántas veces usaste estas funciones y cuánto costó, junto a un código sacado de tu suscripción, sin tu nombre. Cloudflare, donde vive el servidor, guarda unos días registros técnicos de cada solicitud (hora, función, resultado y datos de la conexión).</p>
       <p>Según sus condiciones para clientes de empresa, Anthropic no usa estos datos para entrenar sus modelos y borra lo que recibe y genera en un plazo de 30 días, salvo que la solicitud se marque por romper sus reglas de uso o que la ley pida guardarla.
         <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Cuánto guarda Anthropic (en inglés)</a>.</p>
       <p>Junto a cada propuesta hay un botón “Reportar”. Si lo tocas y confirmas, la propuesta se quita y nos llega solo ese texto propuesto, con la app, la función y el idioma. Lo guardamos con el día, sin tu identificador ni lo que escribiste, para revisarlo y mejorar las propuestas. No va a Anthropic.</p>
       <p>Puedes retirar el permiso en Perfil → Ajustes → Privacidad → “Escribe por mí: qué se envía”. Sin Pro, o si la app no muestra estas funciones, no se envía nada de esto.</p>
+      <h3>Aviso de versión nueva</h3>
+      <p>Para avisarte cuando sale una versión nueva, la app pregunta a la tienda, como máximo una vez al día. En iPhone pregunta a la búsqueda pública de la App Store (Apple) y solo manda el identificador de la app y el país de tu teléfono, en dos letras. En Android la pregunta la hace la biblioteca oficial de actualización de Google Play: la app no manda nada propio y es Google Play quien consulta la app y su versión. Apple y Google reciben además los datos técnicos de cualquier conexión, como la dirección IP, y los tratan según sus propias políticas. La consulta no lleva lo que guardas en la app ni tu compra. Si hay una versión nueva, la app te lo avisa y tú decides si actualizas. Sin internet, no pasa nada.
+        <a href="https://www.apple.com/legal/privacy/">Privacidad de Apple</a> ·
+        <a href="https://policies.google.com/privacy">Privacidad de Google</a>.</p>
 
       <h3>Arreglos de la app</h3>
       <p>Al abrir, la app pregunta a los servidores de Expo (EAS Update) si hay un arreglo nuevo y, si lo hay, lo descarga. Expo recibe datos técnicos: la versión de la app, el sistema, un identificador al azar de la instalación y la dirección IP de la conexión. No recibe lo que guardas en la app.
@@ -74,13 +82,19 @@
       <h3>Comentarios desde la app</h3>
       <p>Si nos escribes desde Perfil → Ajustes → Ayuda → Enviar comentarios, recibimos tu mensaje, el tipo (algo falla, una idea o me encanta), tu correo si lo pones, la versión de la app, el modelo y sistema de tu teléfono y el idioma. Nada más: ni tus datos de la app ni tu compra. Lo guardamos en nuestro servidor (Cloudflare) hasta 180 días, solo para responderte y mejorar la app. Si no hay internet, se guarda en el teléfono y se manda después.</p>
 
+      <h3>Otros casos</h3>
+      <ul>
+        <li><strong>El sensor de movimiento.</strong> El nivel de la cámara lee el acelerómetro para decirte si el teléfono está derecho. Se usa en el teléfono, no se guarda y no sale de él. No pide permiso porque no ve tu actividad física.</li>
+        <li><strong>Reportar traducción.</strong> Al reportar una traducción sale el id del texto, el idioma, la versión, el motivo que elijas y, si la escribes, una sugerencia corta. Va a nuestro servidor (en Cloudflare), sin tu identificador ni tus datos de la app.</li>
+      </ul>
+
       <h3>Cuando tú compartes</h3>
       <p>Si compartes una imagen, un PDF, un texto o un respaldo, tú eliges a dónde va. Esa copia queda fuera de la app y la manejan la app o la persona que la recibe.</p>
 
       <h2>Lo que no hacemos</h2>
       <ul>
         <li>No pedimos cuenta ni contraseña.</li>
-        <li>No usamos herramientas propias de estadísticas ni de seguimiento.</li>
+        <li>No usamos herramientas propias de estadísticas ni de seguimiento, aparte del conteo de la pantalla de Pro y, en iPhone, de saber si llegaste por un anuncio de la App Store.</li>
         <li>No vendemos ni rentamos tus datos.</li>
         <li>No subimos tus contactos, tu galería ni tu calendario.</li>
       </ul>
@@ -88,6 +102,7 @@
       <h2>Cuánto tiempo se guarda</h2>
       <ul>
         <li>En tu teléfono: hasta que lo borres.</li>
+        <li>En tu iCloud (iPhone): las últimas 3 copias, hasta que las borres.</li>
         <li>En nuestro servidor: los conteos de uso por mes, sin tu contenido, y los textos que reportes, sin datos tuyos. Tus comentarios desde la app, hasta 180 días.</li>
         <li>En RevenueCat, Anthropic, Cloudflare, Expo, Apple y Google Play: según sus propias políticas.</li>
       </ul>
@@ -98,9 +113,12 @@
       <h2>Si vives en la Unión Europea, Noruega, Islandia, Liechtenstein, el Reino Unido o Suiza</h2>
       <p>El Reglamento General de Protección de Datos (RGPD), o la ley de tu país en el Reino Unido y Suiza, te da estos derechos sobre lo que tienen RevenueCat o nuestro servidor: pedir una copia, corregirlo, borrarlo, limitar u oponerte a su uso y recibirlo en un archivo. Escríbenos al correo de Contacto y te contestamos en un mes como máximo.</p>
       <ul>
-        <li>Por qué podemos usarlo: la compra de Pro, para darte lo que pagaste (contrato); la IA, con tu permiso, que puedes retirar cuando quieras en Ajustes; el conteo de usos del mes, los registros técnicos y la búsqueda de arreglos, para que todo funcione, sea seguro y respete el límite de Pro (interés legítimo); las propuestas que reportas y los comentarios que mandas, para responderte y mejorar la app (interés legítimo).</li>
+        <li>Por qué podemos usarlo: la compra de Pro, para darte lo que pagaste (contrato); la IA, con tu permiso, que puedes retirar cuando quieras en Ajustes; el conteo de usos del mes, los registros técnicos y la búsqueda de arreglos, para que todo funcione, sea seguro y respete el límite de Pro (interés legítimo); las propuestas y las traducciones que reportas y los comentarios que mandas, para responderte y mejorar la app (interés legítimo).</li>
+        <li>También: el aviso de versión nueva (App Store o Google Play), para que sepas cuándo actualizar (interés legítimo).</li>
+        <li>En estos países no contamos cuántas veces ves la pantalla de Pro ni preguntamos si llegaste por un anuncio de la App Store. Depende de la región que tiene tu teléfono.</li>
         <li>No tienes que darnos tu nombre ni tu correo para usar la app. Sin los datos de la compra no podemos darte Pro.</li>
-        <li>Dónde: en Estados Unidos y en México. Los contratos de RevenueCat, Cloudflare y Anthropic incluyen las cláusulas tipo de protección de datos de la Unión Europea.</li>
+        <li>Dónde: en Estados Unidos y en México. Los contratos de RevenueCat, Cloudflare y Anthropic incluyen las cláusulas tipo de protección de datos de la Unión Europea. Expo declara que cumple el Marco de Privacidad de Datos de Estados Unidos con la Unión Europea y Suiza.</li>
+        <li>Cuánto tiempo: arriba está el de cada cosa. El conteo de usos de cada mes no se borra solo; lo borramos si nos lo pides. Los textos que reportas no llevan nada que diga que son tuyos, así que no podemos buscarlos por persona.</li>
         <li>No tomamos decisiones automáticas sobre ti ni hacemos perfiles.</li>
         <li>Si algo no te convence, puedes quejarte con la autoridad de protección de datos de tu país (<a href="https://www.edpb.europa.eu/about-edpb/our-members_en">lista de la Unión Europea</a>), con la ICO en el Reino Unido o con el FDPIC en Suiza.</li>
       </ul>
@@ -122,32 +140,34 @@
       <div class="resumen">
         <p><strong>In short</strong></p>
         <ul>
-          <li>You don’t need an account. What you enter stays on your phone.</li>
+          <li>You don’t need an account. What you enter is saved on your phone.</li>
           <li>We don’t sell your data.</li>
-          <li>Something leaves your phone only in these cases: buying Pro (App Store or Google Play, with RevenueCat); “Captions to post”, “Job report” and “Shot list”, if you use them (our server and Claude, Anthropic’s AI); checking for app fixes (Expo); feedback you send us from the app (our server); the copy of your data to your iCloud, if you turn it on (iPhone only, with Pro); and when you share something.</li>
+          <li>Something leaves your phone in these cases: buying Pro (App Store or Google Play, with RevenueCat); how many times you see the Pro screen and, on iPhone, whether you came from an App Store ad (RevenueCat; below we say in which countries we don’t); “Captions to post”, “Job report”, “Shot list” and “Message for your client”, if you use them (our server and Claude, Anthropic’s AI); checking for a new version (App Store or Google Play); checking for app fixes (Expo); feedback you send us from the app (our server); the daily copy of your data to your iCloud Drive (iPhone only; you turn it off on the backups screen); translation reports you send (our server); and when you share something.</li>
         </ul>
       </div>
 
       <h2>Who is responsible</h2>
       <p>Esmero is an app by Victor Emmanuel López Martínez, an independent developer based in Nuevo León, Mexico. Write to us at <a href="mailto:esmeroapp.oficial+soporte@gmail.com">esmeroapp.oficial+soporte@gmail.com</a>.</p>
 
-      <h2>What stays on your phone</h2>
+      <h2>What is saved on your phone</h2>
       <ul>
         <li>Your projects: private name, public text, topic or trade, private notes, the client’s permission, the job report, the captions and the shot list.</li>
-        <li>Your before, in-between and after photos, with the date and time they were taken: a copy is saved inside the app, smaller and without the photo’s location. They aren’t saved to your photo library.</li>
+        <li>Your before, in-between and after photos, with the date and time they were taken: a copy is saved inside the app, smaller and without the photo’s location. They don’t go to your photo library unless you turn on “Also save to Photos” (on Android, “Also save to gallery”).</li>
+        <li>Your follow-ups: how often the next photo is due and on what day.</li>
         <li>Your name, @ or business and, if you choose, your logo.</li>
         <li>Your name or nickname and your Profile photo, if you add them. The photo is copied inside the app; neither the name nor the photo goes in the backup.</li>
       </ul>
-      <p>All of this is stored inside the app, on your phone. We don’t have a copy. It’s deleted if you tap “Delete all my data” (Profile → Settings → Data) or delete the app. If your phone backs up to iCloud or Google, those backups may include the app’s data; Apple or Google handle them with your account.</p>
+      <p>All of this is stored inside the app, on your phone. We don’t have a copy. It’s deleted if you tap “Delete all my data” (Profile → Settings → Data) or delete the app. If your phone backs up to iCloud or Google, those backups may include the app’s data; Apple or Google handle them with your account. On iPhone, the app’s daily iCloud copies stay even if you tap “Delete all my data” or delete the app; you delete them in Files, iCloud Drive.</p>
       <p>A backup is a file you save or send. Once it’s outside the app, what happens to it depends on where you put it.</p>
-      <p><strong>iCloud backup (iPhone only, with Pro and if you turn it on):</strong> the app saves a copy of your data to your iCloud Drive once a day and keeps the last 3. Apple handles that copy with your account; we can’t see it. You turn it off on the same backups screen.</p>
+      <p><strong>Automatic iCloud backup (iPhone only, free and on since version 1.2):</strong> the app saves a copy of your data to your iCloud Drive once a day and keeps the last 3. If you reinstall the app, it asks whether you want it back. Apple handles that copy with your account; we can’t see it. You turn it off on the same backups screen.</p>
+      <p><strong>Widgets:</strong> if you add a widget to your Home Screen or Lock Screen, the app passes it what it shows, inside your phone. Anyone who sees your screen can see it.</p>
 
       <h2>Permissions it may ask for</h2>
       <p>Each permission is requested the first time you use the feature. You can say no: the rest of the app keeps working. You can change them anytime in your phone settings.</p>
       <ul>
-        <li><strong>Camera:</strong> when you take a before or after photo. Photos stay on your phone.</li>
+        <li><strong>Camera:</strong> when you take a before or after photo. Photos are saved on your phone.</li>
         <li><strong>Photos:</strong> your phone’s picker opens to pick before or after photos, your logo or your Profile photo; the app only gets the ones you choose.</li>
-        <li><strong>Photos (add only):</strong> to save to your library the final image you choose to save. Your other photos aren’t viewed or changed.</li>
+        <li><strong>Photos (add only):</strong> to save to your library the final image you choose to save and, if you turn it on, the photos you take here. Your other photos aren’t viewed or changed.</li>
         <li><strong>Notifications:</strong> for your reminders. They are scheduled on your phone; we don’t send notifications from a server.</li>
         <li><strong>Face ID, fingerprint or phone passcode:</strong> only if you turn on the app lock. The app never sees your face or fingerprint; the phone only says yes or no.</li>
       </ul>
@@ -155,21 +175,27 @@
       <h2>When something leaves your phone</h2>
 
       <h3>Buying Pro</h3>
-      <p>You pay with your Apple or Google account; we never see your card. To check whether you have Pro we use RevenueCat, which receives your purchases in this app (what, when and with which offer), an anonymous ID the app creates (not your name or email) and technical details such as the system and app version.
+      <p>You pay with your Apple or Google account; we never see your card. To check whether you have Pro we use RevenueCat, which receives your purchases in this app (what, when and with which offer), an anonymous ID the app creates (not your name or email) and technical details such as the system and app version. With that same ID we count how many times you see the Pro screen and which part of the app you came from, to know what to improve. It carries nothing you enter.
+        On iPhone, RevenueCat asks Apple whether you installed the app from an App Store ad (Apple Ads) and which one: the campaign, the group and the keyword. It tells us which ads work. It doesn’t ask for tracking permission or use the advertising identifier. It carries nothing you enter. We don’t do the Pro screen count or this check if your phone’s region is in the European Union, Norway, Iceland, Liechtenstein, the UK or Switzerland, or if it can’t be read.
         <a href="https://www.revenuecat.com/privacy/">RevenueCat privacy policy</a>.</p>
 
-      <h3>“Captions to post”, “Job report” and “Shot list”: third-party artificial intelligence (Pro only, and only if you use them)</h3>
+      <h3>“Captions to post”, “Job report”, “Shot list” and “Message for your client”: third-party artificial intelligence (Pro only, and only if you use them)</h3>
       <p>These features draft a suggestion using another company’s artificial intelligence: <strong>Claude, by Anthropic</strong>. Before the first use we ask your permission. When you tap the button, the app sends, encrypted, only what that feature needs:</p>
       <ul>
         <li><strong>Captions to post:</strong> the topic, “What you did” (taken from the pair’s public note or the project’s public text, and you can change it), the tone, how many photos there are, the time between them and, if it’s part of a challenge, its number. Never your photos, private notes or project name.</li>
         <li><strong>Job report:</strong> the trade and the notes shown in “What gets sent.” Never your photos, project name or private notes.</li>
         <li><strong>Shot list:</strong> the topic and what you write in “What you'll do.” Never your photos, project name or private notes.</li>
+        <li><strong>Message for your client:</strong> the project’s public name, your notes for the client, your photo dates and the day of your next follow-up. Never your photos or private notes.</li>
       </ul>
       <p>It goes to our server (on Cloudflare) and from there to Anthropic’s Claude API, which prepares the suggestion. You review everything before saving it. Our server doesn’t store your text or photos. To check your Pro it sends RevenueCat the app’s anonymous ID. To respect the usage limit it stores, per month, how many times you used these features and what it cost, next to a code derived from your subscription, without your name. Cloudflare, where the server runs, keeps technical logs of each request for a few days (time, feature, result and connection details).</p>
       <p>Under its commercial terms, Anthropic doesn’t use this data to train its models and deletes inputs and outputs within 30 days, unless a request is flagged for breaking its usage policy or the law requires keeping it.
         <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">How long Anthropic keeps data</a>.</p>
       <p>Next to each suggestion there’s a “Report” button. If you tap it and confirm, the suggestion is removed and only that suggested text reaches us, with the app, the feature and the language. We keep it with the date, without your ID or what you typed, to review it and improve the suggestions. It isn’t sent to Anthropic.</p>
       <p>You can withdraw permission in Profile → Settings → Privacy → “Write it for me: what is sent”. Without Pro, or if the app doesn’t show these features, none of this is sent.</p>
+      <h3>New version notice</h3>
+      <p>To let you know when a new version is out, the app asks the store, at most once a day. On iPhone it asks the public App Store search (Apple) and sends only the app’s identifier and your phone’s country, in two letters. On Android the question is asked by Google Play’s official update library: the app sends nothing of its own and Google Play is the one that looks up the app and its version. Apple and Google also receive the technical details of any connection, such as the IP address, and handle them under their own policies. The check doesn’t carry what you store in the app or your purchase. If there is a new version, the app tells you and you decide whether to update. Without internet, nothing happens.
+        <a href="https://www.apple.com/legal/privacy/">Apple privacy policy</a> ·
+        <a href="https://policies.google.com/privacy">Google privacy policy</a>.</p>
 
       <h3>App fixes</h3>
       <p>When it opens, the app asks Expo’s servers (EAS Update) whether there’s a new fix and, if there is, downloads it. Expo receives technical details: the app version, the system, a random installation ID and the connection’s IP address. It doesn’t receive what you store in the app.
@@ -178,13 +204,19 @@
       <h3>Feedback from the app</h3>
       <p>If you write to us from Profile → Settings → Help → Send feedback, we receive your message, its type (something’s wrong, an idea or I love it), your email if you add it, the app version, your phone’s model and system, and the language. Nothing else: not your app data or your purchase. We keep it on our server (Cloudflare) for up to 180 days, only to reply and improve the app. Without internet, it waits on your phone and is sent later.</p>
 
+      <h3>Other cases</h3>
+      <ul>
+        <li><strong>The motion sensor.</strong> The camera level reads the accelerometer to tell you whether the phone is straight. It’s used on your phone, isn’t saved and never leaves it. It needs no permission because it doesn’t track your physical activity.</li>
+        <li><strong>Report translation.</strong> Reporting a translation sends the text ID, the language, the version, the reason you pick and, if you write one, a short suggestion. It goes to our server (on Cloudflare), without your ID or your app data.</li>
+      </ul>
+
       <h3>When you share</h3>
       <p>If you share an image, PDF, text or backup, you choose where it goes. That copy is outside the app and is handled by the app or person that receives it.</p>
 
       <h2>What we don’t do</h2>
       <ul>
         <li>We don’t ask for an account or password.</li>
-        <li>We don’t use our own analytics or tracking tools.</li>
+        <li>We don’t use our own analytics or tracking tools, apart from the Pro screen count and, on iPhone, knowing whether you came from an App Store ad.</li>
         <li>We don’t sell or rent your data.</li>
         <li>We don’t upload your contacts, photo library or calendar.</li>
       </ul>
@@ -192,6 +224,7 @@
       <h2>How long it’s kept</h2>
       <ul>
         <li>On your phone: until you delete it.</li>
+        <li>In your iCloud (iPhone): the last 3 copies, until you delete them.</li>
         <li>On our server: monthly usage counts, without your content, and the texts you report, without your details. Your feedback from the app, up to 180 days.</li>
         <li>At RevenueCat, Anthropic, Cloudflare, Expo, Apple and Google Play: according to their own policies.</li>
       </ul>
@@ -202,9 +235,12 @@
       <h2>If you live in the European Union, Norway, Iceland, Liechtenstein, the UK or Switzerland</h2>
       <p>The General Data Protection Regulation (GDPR), or your country’s law in the UK and Switzerland, gives you these rights over what RevenueCat or our server holds: to get a copy, correct it, delete it, restrict or object to its use, and receive it in a file. Write to us at the Contact address and we’ll reply within one month.</p>
       <ul>
-        <li>Why we can use it: buying Pro, to give you what you paid for (contract); AI, with your permission, which you can withdraw at any time in Settings; the monthly use count, technical logs and the check for fixes, to keep everything working, secure and within the Pro limit (legitimate interest); the suggestions you report and the feedback you send, to reply and improve the app (legitimate interest).</li>
+        <li>Why we can use it: buying Pro, to give you what you paid for (contract); AI, with your permission, which you can withdraw at any time in Settings; the monthly use count, technical logs and the check for fixes, to keep everything working, secure and within the Pro limit (legitimate interest); the suggestions and translations you report and the feedback you send, to reply and improve the app (legitimate interest).</li>
+        <li>Also: the new version notice (App Store or Google Play), so you know when to update (legitimate interest).</li>
+        <li>In these countries we don’t count how many times you see the Pro screen or ask whether you came from an App Store ad. It depends on the region set on your phone.</li>
         <li>You don’t have to give us your name or email to use the app. Without the purchase details, we can’t give you Pro.</li>
-        <li>Where: in the United States and Mexico. Our contracts with RevenueCat, Cloudflare and Anthropic include the European Union’s standard contractual clauses on data protection.</li>
+        <li>Where: in the United States and Mexico. Our contracts with RevenueCat, Cloudflare and Anthropic include the European Union’s standard contractual clauses on data protection. Expo states that it complies with the Data Privacy Framework between the United States and the European Union and Switzerland.</li>
+        <li>How long: the time for each thing is above. The monthly use count isn’t deleted automatically; we delete it if you ask. The texts you report carry nothing that says they’re yours, so we can’t look them up by person.</li>
         <li>We don’t make automated decisions about you or build profiles.</li>
         <li>If you’re not satisfied, you can complain to your country’s data protection authority (<a href="https://www.edpb.europa.eu/about-edpb/our-members_en">European Union list</a>), the ICO in the UK or the FDPIC in Switzerland.</li>
       </ul>
@@ -226,32 +262,34 @@
       <div class="resumen">
         <p><strong>Resumindo</strong></p>
         <ul>
-          <li>Você não precisa de conta. O que você anota fica no seu celular.</li>
+          <li>Você não precisa de conta. O que você anota é salvo no seu celular.</li>
           <li>Não vendemos seus dados.</li>
-          <li>Algo sai do seu celular só nestes casos: a compra do Pro (App Store ou Google Play, com RevenueCat); “Textos para postar”, “Relatório de entrega” e “Lista de fotos”, se você usar (nosso servidor e o Claude, a IA da Anthropic); a busca de correções do app (Expo); os comentários que você nos manda pelo app (nosso servidor); a cópia dos seus dados no seu iCloud, se você ligar (só no iPhone e com o Pro); e quando você compartilha algo.</li>
+          <li>Algo sai do seu celular nestes casos: a compra do Pro (App Store ou Google Play, com RevenueCat); quantas vezes você vê a tela do Pro e, no iPhone, se você chegou por um anúncio da App Store (RevenueCat; abaixo dizemos em quais países não); “Textos para postar”, “Relatório de entrega”, “Lista de fotos” e “Mensagem para seu cliente”, se você usar (nosso servidor e o Claude, a IA da Anthropic); a consulta de versão nova (App Store ou Google Play); a busca de correções do app (Expo); os comentários que você nos manda pelo app (nosso servidor); a cópia diária dos seus dados no seu iCloud Drive (só no iPhone; você desliga na tela de backups); os reportes de tradução que você manda (nosso servidor); e quando você compartilha algo.</li>
         </ul>
       </div>
 
       <h2>Quem é o responsável</h2>
       <p>O Esmero é um app de Victor Emmanuel López Martínez, desenvolvedor independente com endereço em Nuevo León, México. Escreva para <a href="mailto:esmeroapp.oficial+soporte@gmail.com">esmeroapp.oficial+soporte@gmail.com</a>.</p>
 
-      <h2>O que fica no seu celular</h2>
+      <h2>O que é salvo no seu celular</h2>
       <ul>
         <li>Seus projetos: nome privado, texto público, tema ou ramo, notas privadas, a permissão do cliente, o relatório de entrega, os textos para postar e a lista de fotos.</li>
-        <li>Suas fotos de antes, durante e depois, com data e hora em que foram tiradas: fica salva uma cópia dentro do app, menor e sem a localização da foto. Elas não vão para a sua galeria.</li>
+        <li>Suas fotos de antes, durante e depois, com data e hora em que foram tiradas: fica salva uma cópia dentro do app, menor e sem a localização da foto. Elas só vão para a sua galeria se você ativar “Salvar também em Fotos” (no Android, “Salvar também na galeria”).</li>
+        <li>Seus acompanhamentos: de quanto em quanto tempo é a próxima foto e em que dia.</li>
         <li>Seu nome, @ ou negócio e, se você escolher, seu logo.</li>
         <li>Seu nome ou apelido e sua foto de Perfil, se você colocar. A foto é copiada dentro do app; nem o nome nem a foto vão no backup.</li>
       </ul>
-      <p>Tudo isso fica dentro do app, no seu celular. Não temos uma cópia. É apagado se você tocar em “Apagar todos os meus dados” (Perfil → Ajustes → Dados) ou se apagar o app. Se o seu celular faz cópias no iCloud ou no Google, essas cópias podem incluir os dados do app; quem cuida delas é a Apple ou o Google, com a sua conta.</p>
+      <p>Tudo isso é salvo dentro do app, no seu celular. Não temos uma cópia. É apagado se você tocar em “Apagar todos os meus dados” (Perfil → Ajustes → Dados) ou se apagar o app. Se o seu celular faz cópias no iCloud ou no Google, essas cópias podem incluir os dados do app; quem cuida delas é a Apple ou o Google, com a sua conta. No iPhone, as cópias diárias do app no iCloud continuam mesmo se você tocar em “Apagar todos os meus dados” ou apagar o app; você as apaga em Arquivos, iCloud Drive.</p>
       <p>O backup é um arquivo que você salva ou envia. Depois que sai do app, o que acontece com ele depende de onde você o colocar.</p>
-      <p><strong>Backup no iCloud (só no iPhone, com o Pro e se você ligar):</strong> o app salva uma cópia dos seus dados no seu iCloud Drive uma vez por dia e mantém as 3 últimas. Quem cuida dessa cópia é a Apple, com a sua conta; nós não a vemos. Você desliga na mesma tela de backups.</p>
+      <p><strong>Backup automático no iCloud (só no iPhone, grátis e ligado desde a versão 1.2):</strong> o app salva uma cópia dos seus dados no seu iCloud Drive uma vez por dia e mantém as 3 últimas. Se você reinstalar o app, ele pergunta se você quer recuperá-la. Quem cuida dessa cópia é a Apple, com a sua conta; nós não a vemos. Você desliga na mesma tela de backups.</p>
+      <p><strong>Widgets:</strong> se você colocar um widget na tela de início ou de bloqueio, o app passa para ele o que ele mostra, dentro do celular. Quem vir sua tela pode ver.</p>
 
       <h2>Permissões que ele pode pedir</h2>
       <p>Cada permissão é pedida na primeira vez que você usa a função. Você pode dizer não: o resto do app continua funcionando. Você pode mudar isso quando quiser nos ajustes do celular.</p>
       <ul>
-        <li><strong>Câmera:</strong> quando você tira uma foto de antes ou depois. As fotos ficam no seu celular.</li>
+        <li><strong>Câmera:</strong> quando você tira uma foto de antes ou depois. As fotos são salvas no seu celular.</li>
         <li><strong>Fotos:</strong> abre o seletor do celular para escolher fotos de antes ou depois, seu logo ou sua foto de Perfil; o app só recebe as que você escolher.</li>
-        <li><strong>Fotos (só adicionar):</strong> para salvar na sua galeria a imagem final que você escolhe salvar. Suas outras fotos não são vistas nem alteradas.</li>
+        <li><strong>Fotos (só adicionar):</strong> para salvar na sua galeria a imagem final que você escolhe salvar e, se você ativar, as fotos que tira aqui. Suas outras fotos não são vistas nem alteradas.</li>
         <li><strong>Notificações:</strong> para os seus lembretes. Elas são programadas no celular; não usamos notificações enviadas de um servidor.</li>
         <li><strong>Face ID, digital ou senha do celular:</strong> só se você ativar o bloqueio do app. O app nunca vê seu rosto nem sua digital; o celular só diz se passou ou não.</li>
       </ul>
@@ -259,21 +297,27 @@
       <h2>Quando algo sai do seu celular</h2>
 
       <h3>A compra do Pro</h3>
-      <p>Você paga com a sua conta da Apple ou do Google; nunca vemos seu cartão. Para saber se você tem o Pro usamos o RevenueCat, que recebe suas compras neste app (o que, quando e com qual oferta), um identificador anônimo criado pelo app (não seu nome nem seu e-mail) e dados técnicos como o sistema e a versão do app.
+      <p>Você paga com a sua conta da Apple ou do Google; nunca vemos seu cartão. Para saber se você tem o Pro usamos o RevenueCat, que recebe suas compras neste app (o que, quando e com qual oferta), um identificador anônimo criado pelo app (não seu nome nem seu e-mail) e dados técnicos como o sistema e a versão do app. Com esse mesmo identificador contamos quantas vezes você vê a tela do Pro e de que parte do app você veio, para saber o que melhorar. Não leva nada do que você anota.
+        No iPhone, o RevenueCat pergunta à Apple se você instalou o app por um anúncio da App Store (Apple Ads) e por qual: a campanha, o grupo e a palavra-chave. Serve para saber quais anúncios funcionam. Não pede permissão de rastreamento nem usa o identificador de publicidade. Não leva nada do que você anota. Nem a contagem da tela do Pro nem essa pergunta são feitas se a região do seu celular for da União Europeia, Noruega, Islândia, Liechtenstein, Reino Unido ou Suíça, ou se não der para ler.
         <a href="https://www.revenuecat.com/privacy/">Privacidade do RevenueCat</a>.</p>
 
-      <h3>“Textos para postar”, “Relatório de entrega” e “Lista de fotos”: inteligência artificial de terceiros (só com o Pro e só se você usar)</h3>
+      <h3>“Textos para postar”, “Relatório de entrega”, “Lista de fotos” e “Mensagem para seu cliente”: inteligência artificial de terceiros (só com o Pro e só se você usar)</h3>
       <p>Estas funções preparam uma sugestão com a inteligência artificial de outra empresa: <strong>o Claude, da Anthropic</strong>. Antes do primeiro uso, pedimos sua permissão. Quando você toca no botão, o app envia, criptografado, só o que essa função precisa:</p>
       <ul>
         <li><strong>Textos para postar:</strong> o tema, “O que você fez” (vem da nota pública do par ou do texto público do projeto, e você pode mudar), o tom, quantas fotos há, o tempo entre elas e, se for parte de um desafio, o número dele. Nunca suas fotos, suas notas privadas nem o nome do projeto.</li>
         <li><strong>Relatório de entrega:</strong> o ramo e as notas que aparecem em “O que é enviado”. Nunca suas fotos, o nome do projeto nem suas notas privadas.</li>
         <li><strong>Lista de fotos:</strong> o tema e o que você escreve em “O que você vai fazer”. Nunca suas fotos, o nome do projeto nem suas notas privadas.</li>
+        <li><strong>Mensagem para seu cliente:</strong> o nome público do projeto, suas notas para o cliente, as datas das fotos e o dia do seu próximo acompanhamento. Nunca suas fotos nem suas notas privadas.</li>
       </ul>
       <p>Vai para o nosso servidor (na Cloudflare) e de lá para a API do Claude, da Anthropic, que prepara a sugestão. Você revisa tudo antes de salvar. Nosso servidor não guarda seu texto nem suas fotos. Para verificar seu Pro, ele manda ao RevenueCat o identificador anônimo do app. Para respeitar o limite de usos, ele guarda, por mês, quantas vezes você usou estas funções e quanto custou, junto com um código tirado da sua assinatura, sem o seu nome. A Cloudflare, onde o servidor funciona, guarda por alguns dias registros técnicos de cada solicitação (hora, função, resultado e dados da conexão).</p>
       <p>Pelas condições dela para clientes empresariais, a Anthropic não usa esses dados para treinar seus modelos e apaga o que recebe e gera em até 30 dias, a menos que a solicitação seja marcada por violar suas regras de uso ou que a lei exija guardá-la.
         <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Quanto tempo a Anthropic guarda (em inglês)</a>.</p>
       <p>Ao lado de cada sugestão há um botão “Denunciar”. Se você tocar e confirmar, a sugestão sai e recebemos só esse texto sugerido, com o app, a função e o idioma. Guardamos com a data, sem o seu identificador nem o que você escreveu, para revisar e melhorar as sugestões. Não vai para a Anthropic.</p>
       <p>Você pode retirar a permissão em Perfil → Ajustes → Privacidade → “Escreva por mim: o que é enviado”. Sem o Pro, ou se o app não mostrar estas funções, nada disso é enviado.</p>
+      <h3>Aviso de versão nova</h3>
+      <p>Para avisar quando sai uma versão nova, o app pergunta à loja, no máximo uma vez por dia. No iPhone ele pergunta à busca pública da App Store (Apple) e manda só o identificador do app e o país do seu celular, em duas letras. No Android quem pergunta é a biblioteca oficial de atualização do Google Play: o app não manda nada próprio e é o Google Play que consulta o app e a versão dele. A Apple e o Google também recebem os dados técnicos de qualquer conexão, como o endereço IP, e tratam esses dados conforme as próprias políticas. A consulta não leva o que você guarda no app nem a sua compra. Se houver uma versão nova, o app avisa e você decide se atualiza. Sem internet, nada acontece.
+        <a href="https://www.apple.com/legal/privacy/">Privacidade da Apple</a> ·
+        <a href="https://policies.google.com/privacy">Privacidade do Google</a>.</p>
 
       <h3>Correções do app</h3>
       <p>Ao abrir, o app pergunta aos servidores da Expo (EAS Update) se há uma correção nova e, se houver, baixa. A Expo recebe dados técnicos: a versão do app, o sistema, um identificador aleatório da instalação e o endereço IP da conexão. Ela não recebe o que você guarda no app.
@@ -282,13 +326,19 @@
       <h3>Comentários pelo app</h3>
       <p>Se você escrever pelo Perfil → Ajustes → Ajuda → Enviar comentários, recebemos sua mensagem, o tipo (algo deu errado, uma ideia ou adorei), seu e-mail se você colocar, a versão do app, o modelo e o sistema do celular e o idioma. Nada mais: nem seus dados do app nem sua compra. Guardamos no nosso servidor (Cloudflare) por até 180 dias, só para responder e melhorar o app. Sem internet, é salvo no celular e enviado depois.</p>
 
+      <h3>Outros casos</h3>
+      <ul>
+        <li><strong>O sensor de movimento.</strong> O nível da câmera lê o acelerômetro para dizer se o celular está reto. Isso é usado no celular, não fica salvo e não sai dele. Não pede permissão porque não vê sua atividade física.</li>
+        <li><strong>Reportar tradução.</strong> Ao reportar uma tradução, saem o id do texto, o idioma, a versão, o motivo que você escolher e, se você escrever, uma sugestão curta. Vai para o nosso servidor (na Cloudflare), sem o seu identificador nem os seus dados do app.</li>
+      </ul>
+
       <h3>Quando você compartilha</h3>
       <p>Se você compartilha uma imagem, um PDF, um texto ou um backup, você escolhe para onde vai. Essa cópia fica fora do app e quem cuida dela é o app ou a pessoa que a recebe.</p>
 
       <h2>O que não fazemos</h2>
       <ul>
         <li>Não pedimos conta nem senha.</li>
-        <li>Não usamos ferramentas próprias de estatísticas nem de rastreamento.</li>
+        <li>Não usamos ferramentas próprias de estatísticas nem de rastreamento, além da contagem da tela do Pro e, no iPhone, de saber se você chegou por um anúncio da App Store.</li>
         <li>Não vendemos nem alugamos seus dados.</li>
         <li>Não enviamos seus contatos, sua galeria nem seu calendário.</li>
       </ul>
@@ -296,6 +346,7 @@
       <h2>Por quanto tempo fica guardado</h2>
       <ul>
         <li>No seu celular: até você apagar.</li>
+        <li>No seu iCloud (iPhone): as 3 últimas cópias, até você apagar.</li>
         <li>No nosso servidor: as contagens de uso por mês, sem o seu conteúdo, e os textos que você denunciar, sem seus dados. Seus comentários pelo app, por até 180 dias.</li>
         <li>No RevenueCat, Anthropic, Cloudflare, Expo, Apple e Google Play: conforme as políticas de cada um.</li>
       </ul>
@@ -306,9 +357,12 @@
       <h2>Se você mora na União Europeia, Noruega, Islândia, Liechtenstein, Reino Unido ou Suíça</h2>
       <p>O Regulamento Geral sobre a Proteção de Dados (RGPD), ou a lei do seu país no Reino Unido e na Suíça, te dá estes direitos sobre o que o RevenueCat ou o nosso servidor têm: pedir uma cópia, corrigir, apagar, limitar ou se opor ao uso e receber tudo em um arquivo. Escreva para nós no e-mail de Contato e respondemos em até um mês.</p>
       <ul>
-        <li>Por que podemos usar: a compra do Pro, para te dar o que você pagou (contrato); a IA, com a sua permissão, que você pode retirar quando quiser nos Ajustes; a contagem de usos do mês, os registros técnicos e a busca de correções, para que tudo funcione, seja seguro e respeite o limite do Pro (interesse legítimo); as sugestões que você denuncia e os comentários que você manda, para responder e melhorar o app (interesse legítimo).</li>
+        <li>Por que podemos usar: a compra do Pro, para te dar o que você pagou (contrato); a IA, com a sua permissão, que você pode retirar quando quiser nos Ajustes; a contagem de usos do mês, os registros técnicos e a busca de correções, para que tudo funcione, seja seguro e respeite o limite do Pro (interesse legítimo); as sugestões e as traduções que você denuncia e os comentários que você manda, para responder e melhorar o app (interesse legítimo).</li>
+        <li>Também: o aviso de versão nova (App Store ou Google Play), para você saber quando atualizar (interesse legítimo).</li>
+        <li>Nesses países não contamos quantas vezes você vê a tela do Pro nem perguntamos se você chegou por um anúncio da App Store. Depende da região definida no seu celular.</li>
         <li>Você não precisa nos dar seu nome nem seu e-mail para usar o app. Sem os dados da compra, não podemos te dar o Pro.</li>
-        <li>Onde: nos Estados Unidos e no México. Os contratos do RevenueCat, da Cloudflare e da Anthropic incluem as cláusulas contratuais padrão de proteção de dados da União Europeia.</li>
+        <li>Onde: nos Estados Unidos e no México. Os contratos do RevenueCat, da Cloudflare e da Anthropic incluem as cláusulas contratuais padrão de proteção de dados da União Europeia. A Expo declara que cumpre o Marco de Privacidade de Dados dos Estados Unidos com a União Europeia e a Suíça.</li>
+        <li>Por quanto tempo: o de cada coisa está acima. A contagem de usos de cada mês não é apagada sozinha; apagamos se você pedir. Os textos que você denuncia não levam nada que diga que são seus, então não conseguimos buscá-los por pessoa.</li>
         <li>Não tomamos decisões automáticas sobre você nem criamos perfis.</li>
         <li>Se algo não te convencer, você pode reclamar à autoridade de proteção de dados do seu país (<a href="https://www.edpb.europa.eu/about-edpb/our-members_en">lista da União Europeia</a>), à ICO no Reino Unido ou ao FDPIC na Suíça.</li>
       </ul>
