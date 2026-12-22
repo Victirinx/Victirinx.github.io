@@ -2,7 +2,9 @@
 // (#l=<lengua>&v1=<base64url de JSON>), que el servidor nunca recibe. Cualquiera puede armar un enlace: todo se valida y
 // se recorta aquí con los topes de la app (app-04/codigo/src/dominio/lista.ts), se escribe solo con textContent y los
 // enlaces de tienda salen solo si son https, con su dominio a la vista. Sin recursos de fuera (CSP de lista.html).
-// Sin document (pruebas con vm) solo expone ListaDetalo.leer y ListaDetalo.dominio.
+// Debajo va el botón a la tienda (C-223). Sus enlaces están fijos en lista.html, con la campaña lista-web: no llevan nada de
+// la lista ni de quien la abre. Aquí solo se escribe su texto y se esconde la tienda que no es de ese teléfono.
+// Sin document (pruebas con vm) solo expone ListaDetalo.leer, ListaDetalo.dominio y ListaDetalo.tienda.
 // Lo prueban .herramientas/listaDetalo.test.mjs y app-04/codigo/src/dominio/lista.test.ts.
 (function (raiz) {
   'use strict';
@@ -22,6 +24,7 @@
       aviso: 'Lista hecha con Detalo. No revisamos su contenido.', reportar: 'Reportar',
       asunto: 'Reportar una lista de Detalo', cuerpo: 'Quiero reportar esta lista:',
       error: 'No pudimos leer esta lista. Pide que te la manden otra vez.',
+      hacer: 'Haz tu lista en Detalo', conocer: 'Conoce Detalo',
     },
     en: {
       lista: function (n) { return n + '’s wish list'; }, miLista: 'My wish list', sinLista: 'Wish list',
@@ -29,6 +32,7 @@
       aviso: 'List made with Detalo. We don’t review its content.', reportar: 'Report',
       asunto: 'Report a Detalo list', cuerpo: 'I want to report this list:',
       error: 'We couldn’t read this list. Ask them to send it again.',
+      hacer: 'Make your list with Detalo', conocer: 'Discover Detalo',
     },
     pt: {
       lista: function (n) { return 'Lista de desejos de ' + n; }, miLista: 'Minha lista de desejos', sinLista: 'Lista de desejos',
@@ -36,6 +40,7 @@
       aviso: 'Lista feita com o Detalo. Não revisamos o conteúdo.', reportar: 'Denunciar',
       asunto: 'Denunciar uma lista do Detalo', cuerpo: 'Quero denunciar esta lista:',
       error: 'Não conseguimos ler esta lista. Peça para mandarem de novo.',
+      hacer: 'Faça sua lista no Detalo', conocer: 'Conheça o Detalo',
     },
     ja: {
       lista: function (n) { return n + 'さんのほしいものリスト'; }, miLista: 'ほしいものリスト', sinLista: 'ほしいものリスト',
@@ -43,6 +48,7 @@
       aviso: 'Detaloで作ったリストです。内容は確認していません。', reportar: '報告する',
       asunto: 'Detaloのリストを報告', cuerpo: 'このリストを報告します：',
       error: 'このリストを読み込めませんでした。もう一度送ってもらってください。',
+      hacer: 'Detaloでリストを作る', conocer: 'Detaloを見てみる',
     },
     ko: {
       lista: function (n) { return n + '님의 위시리스트'; }, miLista: '위시리스트', sinLista: '위시리스트',
@@ -50,6 +56,7 @@
       aviso: 'Detalo로 만든 목록이에요. 내용은 확인하지 않아요.', reportar: '신고',
       asunto: 'Detalo 목록 신고', cuerpo: '이 목록을 신고합니다:',
       error: '이 목록을 읽을 수 없어요. 다시 보내 달라고 해 주세요.',
+      hacer: 'Detalo에서 목록 만들기', conocer: 'Detalo 알아보기',
     },
     'zh-Hant': {
       lista: function (n) { return n + '的願望清單'; }, miLista: '我的願望清單', sinLista: '願望清單',
@@ -57,6 +64,7 @@
       aviso: '這份清單是用 Detalo 製作的。我們不審查內容。', reportar: '檢舉',
       asunto: '檢舉 Detalo 清單', cuerpo: '我要檢舉這份清單：',
       error: '無法讀取這份清單。請對方再傳一次。',
+      hacer: '用 Detalo 建立你的清單', conocer: '認識 Detalo',
     },
     id: {
       lista: function (n) { return 'Daftar keinginan ' + n; }, miLista: 'Daftar keinginanku', sinLista: 'Daftar keinginan',
@@ -64,6 +72,7 @@
       aviso: 'Daftar ini dibuat dengan Detalo. Kami tidak memeriksa isinya.', reportar: 'Laporkan',
       asunto: 'Laporkan daftar Detalo', cuerpo: 'Saya ingin melaporkan daftar ini:',
       error: 'Daftar ini tidak bisa dibaca. Minta dikirim ulang.',
+      hacer: 'Buat daftarmu di Detalo', conocer: 'Kenali Detalo',
     },
     th: {
       lista: function (n) { return 'รายการของที่อยากได้ของ ' + n; }, miLista: 'รายการของที่อยากได้', sinLista: 'รายการของที่อยากได้',
@@ -71,6 +80,7 @@
       aviso: 'รายการนี้สร้างด้วย Detalo เราไม่ได้ตรวจสอบเนื้อหา', reportar: 'รายงาน',
       asunto: 'รายงานรายการจาก Detalo', cuerpo: 'ต้องการรายงานรายการนี้:',
       error: 'อ่านรายการนี้ไม่ได้ ขอให้ส่งมาใหม่อีกครั้ง',
+      hacer: 'สร้างรายการของคุณใน Detalo', conocer: 'รู้จัก Detalo',
     },
     de: {
       lista: function (n) { return 'Wunschliste von ' + n; }, miLista: 'Meine Wunschliste', sinLista: 'Wunschliste',
@@ -78,6 +88,7 @@
       aviso: 'Liste erstellt mit Detalo. Wir prüfen ihren Inhalt nicht.', reportar: 'Melden',
       asunto: 'Eine Detalo-Liste melden', cuerpo: 'Ich möchte diese Liste melden:',
       error: 'Diese Liste konnte nicht gelesen werden. Lass sie dir bitte noch einmal schicken.',
+      hacer: 'Erstelle deine Liste mit Detalo', conocer: 'Detalo kennenlernen',
     },
     fr: {
       lista: function (n) { return 'Liste d’envies ' + (/^[aeiouyàâäéèêëîïôöùûüœæ]/i.test(n) ? 'd’' : 'de ') + n; }, miLista: 'Ma liste d’envies', sinLista: 'Liste d’envies',
@@ -85,6 +96,7 @@
       aviso: 'Liste faite avec Detalo. Nous ne vérifions pas son contenu.', reportar: 'Signaler',
       asunto: 'Signaler une liste Detalo', cuerpo: 'Je veux signaler cette liste :',
       error: 'Impossible de lire cette liste. Demande qu’on te la renvoie.',
+      hacer: 'Fais ta liste avec Detalo', conocer: 'Découvrir Detalo',
     },
     it: {
       lista: function (n) { return 'Lista dei desideri di ' + n; }, miLista: 'La mia lista dei desideri', sinLista: 'Lista dei desideri',
@@ -92,6 +104,7 @@
       aviso: 'Lista creata con Detalo. Non controlliamo il suo contenuto.', reportar: 'Segnala',
       asunto: 'Segnala una lista di Detalo', cuerpo: 'Voglio segnalare questa lista:',
       error: 'Non riusciamo a leggere questa lista. Chiedi di rimandartela.',
+      hacer: 'Crea la tua lista con Detalo', conocer: 'Scopri Detalo',
     },
     nl: {
       lista: function (n) { return 'Verlanglijstje van ' + n; }, miLista: 'Mijn verlanglijstje', sinLista: 'Verlanglijstje',
@@ -99,6 +112,7 @@
       aviso: 'Lijst gemaakt met Detalo. Wij controleren de inhoud niet.', reportar: 'Melden',
       asunto: 'Een Detalo-lijst melden', cuerpo: 'Ik wil deze lijst melden:',
       error: 'Deze lijst kan niet worden gelezen. Vraag of ze hem opnieuw sturen.',
+      hacer: 'Maak je lijst met Detalo', conocer: 'Ontdek Detalo',
     },
     pl: {
       lista: function (n) { return 'Lista życzeń: ' + n; }, miLista: 'Moja lista życzeń', sinLista: 'Lista życzeń',
@@ -106,6 +120,7 @@
       aviso: 'Lista zrobiona w Detalo. Nie sprawdzamy jej treści.', reportar: 'Zgłoś',
       asunto: 'Zgłoszenie listy z Detalo', cuerpo: 'Chcę zgłosić tę listę:',
       error: 'Nie udało się odczytać tej listy. Poproś o ponowne wysłanie.',
+      hacer: 'Zrób swoją listę w Detalo', conocer: 'Poznaj Detalo',
     },
   };
   /** El atributo lang de cada lengua (el portugués es de Brasil). */
@@ -232,7 +247,14 @@
     return { lengua: lenguaDe(p), nombre: texto(datos.n, TOPES.nombre, false), deseos: deseos };
   }
 
-  raiz.ListaDetalo = Object.freeze({ leer: leer, dominio: dominio });
+  /** La tienda del aparato: 'apple', 'play' o '' (las dos). Un iPad se presenta como Mac, pero con pantalla táctil. */
+  function tienda(nav) {
+    var agente = String((nav && nav.userAgent) || '');
+    if (/iPhone|iPad|iPod/.test(agente) || (/Macintosh/.test(agente) && nav.maxTouchPoints > 1)) return 'apple';
+    return /Android/.test(agente) ? 'play' : '';
+  }
+
+  raiz.ListaDetalo = Object.freeze({ leer: leer, dominio: dominio, tienda: tienda });
 
   if (typeof raiz.document === 'undefined') return;
   var documento = raiz.document;
@@ -245,6 +267,22 @@
   }
 
   function vaciar(n) { while (n.firstChild) n.removeChild(n.firstChild); }
+
+  /** En un teléfono, un solo botón con la frase; en otro equipo, la frase y las dos tiendas. */
+  function pintarTiendas(frase) {
+    var texto = documento.getElementById('hacer-texto');
+    var apple = documento.getElementById('apple');
+    var play = documento.getElementById('play');
+    // Con la página de antes todavía guardada en el navegador no hay botón: la lista abre igual.
+    if (!texto || !apple || !play) return;
+    var cual = tienda(raiz.navigator);
+    texto.textContent = frase;
+    texto.hidden = cual !== '';
+    apple.textContent = cual === 'apple' ? frase : 'App Store';
+    play.textContent = cual === 'play' ? frase : 'Google Play';
+    apple.hidden = cual === 'play';
+    play.hidden = cual === 'apple';
+  }
 
   function pintar() {
     var hash = raiz.location ? raiz.location.hash : '';
@@ -262,6 +300,7 @@
     reportar.textContent = t.reportar;
     var enlace = raiz.location ? String(raiz.location.href) : '';
     reportar.setAttribute('href', 'mailto:' + CORREO + '?subject=' + encodeURIComponent(t.asunto) + '&body=' + encodeURIComponent(t.cuerpo + '\n\n' + enlace));
+    pintarTiendas(datos ? t.hacer : t.conocer);
     if (!datos) {
       titulo.textContent = t.sinLista;
       error.textContent = t.error;
